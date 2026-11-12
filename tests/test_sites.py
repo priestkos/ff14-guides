@@ -117,6 +117,13 @@ class FiveMachines(unittest.TestCase):
         self.assertEqual(len(FIVE_MACHINES), 6)
         self.assertEqual(len(set(digests.values())), 1, digests)
 
+    def test_each_figure_skips_a_missing_section(self):
+        # One figure throwing on a null root would stop every later figure in the shared script.
+        for page in FIVE_MACHINES:
+            s = read(page)
+            self.assertEqual(s.count(FIGURE_START), 5, url_path(page))
+            self.assertEqual(s.count(FIGURE_START + "if (!document) return;"), 5, url_path(page))
+
 
 if __name__ == "__main__":
     unittest.main()

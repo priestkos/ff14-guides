@@ -2137,6 +2137,7 @@ const WIDTH = 600, HEIGHT = 380;
 
 // DNC 1 Step sequencer
 (function (document) {
+if (!document) return; // section missing: skip this figure, keep the later ones running
 
 const stage = document.querySelector(".iso-stage");
 const svg = stage.querySelector("svg");
@@ -2622,6 +2623,7 @@ live(step);
 
 // DNC 2 Standard · Technical
 (function (document) {
+if (!document) return; // section missing: skip this figure, keep the later ones running
 
 const stage = document.querySelector(".iso-stage");
 const svg = stage.querySelector("svg");
@@ -3085,6 +3087,7 @@ live(step);
 
 // DNC 3 Closed Position
 (function (document) {
+if (!document) return; // section missing: skip this figure, keep the later ones running
 
 const stage = document.querySelector(".iso-stage");
 const svg = stage.querySelector("svg");
@@ -3571,6 +3574,7 @@ live(step);
 
 // DNC 4 Esprit · Saber Dance
 (function (document) {
+if (!document) return; // section missing: skip this figure, keep the later ones running
 
 const stage = document.querySelector(".iso-stage");
 const svg = stage.querySelector("svg");
@@ -4048,6 +4052,7 @@ live(step);
 
 // DNC 5 Flourish
 (function (document) {
+if (!document) return; // section missing: skip this figure, keep the later ones running
 
 const stage = document.querySelector(".iso-stage");
 const svg = stage.querySelector("svg");
