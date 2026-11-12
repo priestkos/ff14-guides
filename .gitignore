@@ -10,3 +10,6 @@ Dancer_Partner_and_AoE_Guide.md
 ffxiv_bard_opener_guide.html
 dawntrail_dancer_opener_combat_guide.html
 sites/previews/
+
+# Python bytecode from running tests/
+__pycache__/
