@@ -295,8 +295,9 @@ for (const b of ctlButtons) b.addEventListener('click', () => {
 let savedDeck = MAX_DECK, savedLaunch = 1;
 try{
   const sd = localStorage.getItem('carrier404-deck'), sl = localStorage.getItem('carrier404-launch');
-  if (sd !== null && sd !== '') savedDeck = Number(sd);
-  if (sl !== null && sl !== '') savedLaunch = Number(sl);
+  // finite only: a NaN would survive the clamps in setCounts and lock the buttons
+  if (sd !== null && sd !== '' && Number.isFinite(Number(sd))) savedDeck = Number(sd);
+  if (sl !== null && sl !== '' && Number.isFinite(Number(sl))) savedLaunch = Number(sl);
 }catch(e){}
 setCounts(savedDeck, savedLaunch, false);
 
