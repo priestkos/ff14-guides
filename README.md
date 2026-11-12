@@ -42,6 +42,17 @@ cd sites && python -m http.server 8080
 
 Opening `sites/index.html` straight from disk works too.
 
+## Checks
+
+```bash
+python -m unittest discover -s tests   # links, inline-script syntax (needs node), ids, engine copies
+node --test tests/                     # 404 page counter parsing
+```
+
+The six Five Machines pages each inline the same engine. Their generator is not in
+this repo, so an engine fix must land in all six copies; `test_engine_copies_identical`
+fails if one copy drifts.
+
 ## Notes
 
 - All art is inline SVG or canvas — nothing is a bitmap.
